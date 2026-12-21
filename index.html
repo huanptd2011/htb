@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b111c">
+    <meta name="description" content="A searchable, offline-friendly library of HTB Academy study modules.">
+    <title>HTB Study Library</title>
+    <link rel="icon" href="Library/assets/hide01-logo.png" type="image/png">
+    <link rel="stylesheet" href="Library/assets/library.css?v=letsdefend-2">
+    <script defer src="Library/assets/markdown-it.js"></script>
+    <script defer src="Library/assets/purify.js"></script>
+    <script defer src="Library/data/catalog.js?v=letsdefend-2"></script>
+    <script defer src="Library/assets/library.js?v=letsdefend-2"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="topbar">
+      <button class="mobile-menu icon-button" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">
+        <span class="icon menu" aria-hidden="true"></span>
+      </button>
+      <a class="brand" href="#" aria-label="HTB Study Library home">
+        <img class="brand-logo" src="Library/assets/hide01-logo.png" alt="">
+        <span>HTB Academy<small>STUDY LIBRARY</small></span>
+      </a>
+      <form class="search" role="search">
+        <span class="icon magnify" aria-hidden="true"></span>
+        <input id="query" type="search" placeholder="Search modules, topics, and commands" aria-label="Search the library" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </form>
+      <div class="local-status"><span aria-hidden="true"></span>Offline library</div>
+    </header>
+    <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Study modules">
+        <a class="sidebar-home nav-link" href="#">Library home</a>
+        <nav id="path-nav" aria-label="Module navigation"></nav>
+      </aside>
+      <main class="content" id="content" tabindex="-1" aria-live="polite"></main>
+    </div>
+    <dialog id="image-viewer" aria-label="Image viewer">
+      <form method="dialog"><button class="button" aria-label="Close image">Close</button></form>
+      <img alt="Expanded module image">
+    </dialog>
+  </body>
+</html>

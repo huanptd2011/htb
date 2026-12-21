@@ -1,0 +1,11 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: htb-academy-library
+    ports:
+      - "8080:80"
+    volumes:
+      - ./Modules:/usr/share/nginx/html/Modules:ro
+    restart: unless-stopped

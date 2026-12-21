@@ -1,0 +1,289 @@
+[
+  {
+    "title": "Threat Hunting Learning Path",
+    "modules": [
+      "Defensive/Introduction to Threat Hunting",
+      "Defensive/Threat Hunting Tools",
+      "Defensive/Threat Hunting with SIEM",
+      "Defensive/Threat Hunting with EDR",
+      "Defensive/Threat Hunting with CTI",
+      "Defensive/Threat Hunting with Firewalls",
+      "Defensive/Threat Hunting with IPS-IDS",
+      "Defensive/Threat Hunting with WAF",
+      "Defensive/Threat Hunting with Email Security",
+      "Defensive/Threat Hunting with DNS",
+      "Defensive/Threat Hunting with Deception",
+      "Defensive/Threat Hunting for Email-Based Attacks",
+      "Defensive/Threat Hunting for Ransomware Attacks",
+      "Defensive/Threat Hunting for Web Attacks",
+      "Defensive/Threat Hunting for Network-Based Attacks",
+      "Defensive/Threat Hunting for Privilege Escalation",
+      "Defensive/Threat Hunting for Data Exfiltration Attacks",
+      "Defensive/Detecting Brute Force Attacks",
+      "Defensive/User Behavior Forensics",
+      "Defensive/Threat Hunting for C2 with RITA"
+    ]
+  },
+  {
+    "title": "Malware Analysis Skill Path",
+    "modules": [
+      "Defensive/Malware Analysis Fundamentals",
+      "Defensive/Dynamic Malware Analysis",
+      "Defensive/Building a Malware Analysis Lab",
+      "Defensive/Malware Traffic Analysis with Wireshark",
+      "Defensive/Static Malware Analysis",
+      "Defensive/Malicious Document Analysis",
+      "Defensive/Reverse Engineering",
+      "Defensive/Reverse Engineering 2",
+      "Defensive/VirusTotal for SOC Analysts"
+    ]
+  },
+  {
+    "title": "Cybersecurity for Students",
+    "modules": [
+      "General/Network Fundamentals",
+      "General/Network Fundamentals II",
+      "General/Windows Fundamentals",
+      "Defensive/Linux for Blue Team",
+      "General/Network Protocols",
+      "General/Network Protocols - 2",
+      "Defensive/Introduction to Cryptology",
+      "Defensive/Malware Analysis Fundamentals",
+      "Defensive/Malware Traffic Analysis with Wireshark",
+      "Defensive/How to Investigate a SIEM Alert-",
+      "Defensive/Job Hunting"
+    ]
+  },
+  {
+    "title": "SOC Analyst Learning Path",
+    "modules": [
+      "Defensive/SOC Fundamentals",
+      "Defensive/Cyber Kill Chain",
+      "Defensive/MITRE ATT&CK Framework",
+      "Defensive/Phishing Email Analysis (LetsDefend)",
+      "Defensive/Detecting Advanced Web Attacks",
+      "Defensive/Detecting Web Attacks - 2",
+      "Defensive/Hacked Web Server Analysis",
+      "Defensive/How to Investigate a SIEM Alert-",
+      "Defensive/Malware Analysis Fundamentals",
+      "Defensive/Dynamic Malware Analysis",
+      "Defensive/Malicious Document Analysis",
+      "Defensive/Security Solutions",
+      "Defensive/Network Log Analysis",
+      "Defensive/SIEM 101",
+      "Defensive/Incident Management 101",
+      "Defensive/Splunk",
+      "Defensive/Cyber Threat Intelligence",
+      "Defensive/VirusTotal for SOC Analysts",
+      "Defensive/IT Security Basis for Corporates",
+      "Defensive/Detecting Brute Force Attacks",
+      "Defensive/Building a Malware Analysis Lab",
+      "Defensive/Building a SOC Lab at Home"
+    ]
+  },
+  {
+    "title": "Incident Responder Path",
+    "modules": [
+      "Defensive/Cybersecurity Incident Handling Guide",
+      "Defensive/Incident Response on Windows",
+      "Defensive/Incident Response on Linux",
+      "Defensive/Hacked Web Server Analysis",
+      "Defensive/Log Analysis with Sysmon",
+      "Defensive/Forensic Acquisition and Triage",
+      "Defensive/Memory Forensics",
+      "Defensive/Windows Registry Forensics",
+      "Defensive/Event Log Analysis",
+      "Defensive/Browser Forensics",
+      "Defensive/GTFOBins",
+      "Defensive/Hunting AD Attacks",
+      "Defensive/Writing Reports on Security Incidents",
+      "Defensive/How to Prepare a Cyber Crisis Management Plan",
+      "Defensive/Advanced Event Log Analysis",
+      "Defensive/USB Forensics",
+      "Defensive/Windows Disk Forensics"
+    ]
+  },
+  {
+    "title": "Detection Engineering Path",
+    "modules": [
+      "Defensive/Network Security",
+      "Defensive/Network Design and Security Products",
+      "Defensive/Secure Network Design",
+      "Defensive/Introduction to System Security",
+      "Defensive/Introduction to System Security - 2",
+      "General/Authentication and Authorization",
+      "Defensive/Password Management",
+      "Defensive/Windows System Security",
+      "Defensive/Windows System Security - 2",
+      "Defensive/Linux-Unix System Security",
+      "Defensive/Advanced Linux-Unix System Security",
+      "General/Introduction to Bash Scripting",
+      "General/Advanced Bash Scripting",
+      "Defensive/Bash Scripting for Blue Team",
+      "General/Introduction to PowerShell",
+      "Defensive/PowerShell for Analysis",
+      "Defensive/Advanced PowerShell for Blue Team",
+      "General/Introduction to Python",
+      "Defensive/Python for Blue Team",
+      "Defensive/Attack Surface Management",
+      "Defensive/Cyber Threat Intelligence for Detection",
+      "Defensive/Vulnerability Management",
+      "Defensive/XDR-EDR Basics",
+      "Defensive/XDR-EDR Threat Analysis & Custom Rule",
+      "Defensive/Threat Hunting and IR with XDR-EDR",
+      "Defensive/SIEM Basics, Installation and Configuration",
+      "Defensive/SIEM Log Collection and Parsing",
+      "Defensive/SIEM Alert Generation",
+      "Defensive/SIEM Log Search, Analysis and Reporting",
+      "Defensive/SIEM Alert Tuning",
+      "Defensive/SOAR Fundamentals",
+      "Defensive/Open Source SOAR- TheHive"
+    ]
+  },
+  {
+    "title": "CompTIA CySA+ Preparation Path",
+    "modules": [
+      "Defensive/SOC Fundamentals",
+      "Defensive/Linux for Blue Team",
+      "General/Windows Fundamentals",
+      "General/Network Fundamentals",
+      "General/Network Fundamentals II",
+      "Defensive/Network Design and Security Products",
+      "Defensive/Secure Network Design",
+      "Defensive/Introduction to Cryptology",
+      "Defensive/Network Packet Analysis",
+      "Defensive/Network Log Analysis",
+      "Defensive/Detecting Brute Force Attacks",
+      "Defensive/Linux Memory Forensics",
+      "Defensive/Windows Memory Forensics",
+      "Defensive/Detecting Advanced Web Attacks",
+      "Defensive/Detecting Web Attacks - 2",
+      "Defensive/Malware Traffic Analysis with Wireshark",
+      "Defensive/VirusTotal for SOC Analysts",
+      "Defensive/SIEM Basics, Installation and Configuration",
+      "Defensive/SOAR Fundamentals",
+      "Defensive/Malware Analysis Fundamentals",
+      "Defensive/Dynamic Malware Analysis",
+      "Defensive/Phishing Email Analysis (LetsDefend)",
+      "General/Introduction to Python",
+      "Defensive/Cyber Threat Intelligence",
+      "Defensive/Threat Hunting and IR with XDR-EDR",
+      "Defensive/Cyber Kill Chain",
+      "Defensive/MITRE ATT&CK Framework",
+      "Defensive/Incident Response on Linux",
+      "Defensive/Incident Response on Windows",
+      "Defensive/Writing Reports on Security Incidents"
+    ]
+  },
+  {
+    "title": "AWS Security Learning Path",
+    "modules": [
+      "Defensive/AWS CloudWatch",
+      "Defensive/AWS WAF- Defending Web Applications in the Cloud",
+      "Defensive/AWS GuardDuty for Blue Team",
+      "Defensive/AWS CloudTrail- Unveiling AWS Account Activity",
+      "Defensive/AWS Incident Manager - System Manager",
+      "Defensive/Amazon Virtual Private Cloud (VPC)",
+      "General/AWS S3 Basics",
+      "Defensive/AWS Identity and Access Management",
+      "Defensive/AWS Shield"
+    ]
+  },
+  {
+    "title": "SIEM Engineer Career Path",
+    "modules": [
+      "Defensive/SIEM 101",
+      "Defensive/Network Security",
+      "Defensive/SIEM Basics, Installation and Configuration",
+      "Defensive/SIEM Log Collection and Parsing",
+      "Defensive/SIEM Alert Generation",
+      "Defensive/SIEM Log Search, Analysis and Reporting",
+      "Defensive/Splunk",
+      "Defensive/Wazuh",
+      "Defensive/SIEM Alert Tuning",
+      "Defensive/SOAR Fundamentals",
+      "Defensive/Open Source SOAR- TheHive"
+    ]
+  },
+  {
+    "title": "Web Attack Detection and Analysis",
+    "modules": [
+      "Defensive/Detecting Web Attacks - 2",
+      "Defensive/Detecting Advanced Web Attacks",
+      "Defensive/Hacked Web Server Analysis",
+      "Defensive/Detecting Log4Shell Attack",
+      "Defensive/Text4Shell",
+      "Defensive/F5 BIG-IP iControl REST RCE Detection"
+    ]
+  },
+  {
+    "title": "DFIR Learning Path",
+    "modules": [
+      "General/Basics of Hard Disks and File Systems",
+      "Defensive/Windows Data Acquisition",
+      "Defensive/Anti-Forensic Techniques",
+      "Defensive/Digital Forensics on Linux",
+      "Defensive/Windows Memory Forensics",
+      "Defensive/Linux Memory Forensics",
+      "Defensive/Network Forensics",
+      "Defensive/Email Forensics",
+      "General/Android Forensics",
+      "Defensive/iOS Forensics",
+      "Defensive/Understanding Malware",
+      "Defensive/DFIR with EDR"
+    ]
+  },
+  {
+    "title": "Information Security Specialist Career Path",
+    "modules": [
+      "General/Information Security Basics",
+      "Defensive/Cryptographic Algorithms",
+      "Defensive/Organizational Structure and Human Resource Security",
+      "Defensive/Information Security Guidelines",
+      "Defensive/Software Development Basics And SDLC",
+      "Defensive/Risk Management",
+      "Defensive/System Architecture and Hardware Security",
+      "Defensive/Physical Security",
+      "Defensive/Security Audit and Testing",
+      "Defensive/Business Continuity Management",
+      "General/New Generation IT Infrastructures",
+      "General/Computer Crime and Legal Issues",
+      "Defensive/Identity and Access Management",
+      "Defensive/Asset Management and Data Classification"
+    ]
+  },
+  {
+    "title": "Career Switch to Cybersecurity",
+    "modules": [
+      "General/Network Fundamentals",
+      "General/Network Fundamentals II",
+      "General/Windows Fundamentals",
+      "Defensive/Linux for Blue Team",
+      "General/Network Protocols",
+      "General/Network Protocols - 2",
+      "Defensive/Introduction to Cryptology",
+      "Defensive/Malware Analysis Fundamentals",
+      "Defensive/Malware Traffic Analysis with Wireshark",
+      "Defensive/Dynamic Malware Analysis",
+      "Defensive/How to Investigate a SIEM Alert-",
+      "Defensive/Job Hunting"
+    ]
+  },
+  {
+    "title": "CompTIA Network+ Preparation Path",
+    "modules": [
+      "General/Introduction to Networking",
+      "General/Cabling and Connectors",
+      "General/Ethernet Basics",
+      "General/Ethernet Improvements",
+      "General/NICs and Physical Network Cabling",
+      "General/Routing Protocols and NAT",
+      "General/Domain Name System Fundamentals",
+      "Defensive/Securing TCP-IP",
+      "General/Switches and VLANS",
+      "General/IPv6",
+      "General/Wide Area Networks (WAN)",
+      "Defensive/Wireless Security"
+    ]
+  }
+]
